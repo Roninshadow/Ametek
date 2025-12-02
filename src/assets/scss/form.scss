@@ -1,0 +1,131 @@
+/* Стили для страницы form */
+@use 'variables' as *;
+
+.form {
+	background: $white;
+	padding: 100px 0;
+	line-height: 1.4;
+	@media (max-width: 480px) {
+		padding: 50px 0;
+	}
+	.container {
+		.form__title {
+			@include H2-bold;
+			margin-bottom: 10px;
+			@media (max-width: 480px) {
+				@include H4-medium;
+			}
+		}
+		.form__subtitle {
+			@include H3-semibold;
+			padding-bottom: 14px;
+			border-bottom: 1px solid $green;
+			@media (max-width: 480px) {
+				@include H5-regular;
+			}
+		}
+		.form__container {
+			display: flex;
+			gap: 70px;
+			margin-top: 50px;
+			align-items: flex-start;
+			@media (max-width: 768px) {
+				flex-direction: column;
+			}
+			.form__container-form {
+				padding: 40px;
+				background: #e6f7ef;
+				max-width: 500px;
+				border-radius: 10px;
+				@media (max-width: 768px) {
+					max-width: none;
+					padding: 40px 20px;
+				}
+			}
+			.form__container-contacts {
+			}
+			.form__container-form-title {
+				@include H4-medium;
+				text-transform: uppercase;
+			}
+			.form__container-form-subtitle {
+				@include H3-semibold;
+				margin-top: 30px;
+				@media (max-width: 480px) {
+					@include H5-regular;
+				}
+			}
+			.form__container-form-form {
+				display: flex;
+				flex-direction: column;
+				gap: 16px;
+				margin-top: 30px;
+				.form__container-form-form-input {
+					padding: 14px 14px;
+					background: $white;
+					border-radius: 6px;
+					width: 100%;
+				}
+				.form__container-form-form-btn {
+					@include main-btn;
+					&:hover {
+					}
+					&:active {
+					}
+					&:focus {
+					}
+				}
+			}
+			.form__container-form-subtext {
+				@include H8-regular;
+				line-height: 1;
+				margin-top: 30px;
+			}
+			.form__container-contacts-title {
+				@include H4-medium;
+				text-transform: uppercase;
+				margin-bottom: 20px;
+			}
+			.form__container-contacts-list {
+				display: flex;
+				flex-direction: column;
+				gap: 20px;
+				.form__container-contacts-item {
+				}
+				.form__container-contacts-item-title {
+					@include H4-medium;
+					margin-bottom: 10px;
+				}
+				.form__container-contacts-item-info {
+					@include H5-regular;
+					br {
+					}
+				}
+				.form__container-contacts-item-phone {
+					display: flex;
+					align-items: center;
+					gap: 10px;
+					margin-top: 10px;
+					svg {
+					}
+					.form__container-contacts-item-number {
+						&:hover {
+						}
+						&:active {
+						}
+						&:focus {
+						}
+					}
+				}
+			}
+			.form__container-contacts-map {
+				margin-top: 40px;
+				border-radius: 8px;
+				@media (max-width: 768px) {
+					height: 177px;
+					object-fit: cover;
+				}
+			}
+		}
+	}
+}

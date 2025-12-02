@@ -1,0 +1,49 @@
+@use 'variables' as *;
+
+.hero {
+	background-image: url(../images/hero-image.jpg);
+	padding: 105px 0;
+	@media (max-width: 480px) {
+		padding-top: 70px;
+		padding-bottom: 100px;
+	}
+	.container {
+		.hero__title {
+			@include H1-semibold;
+			text-transform: uppercase;
+			max-width: 622px;
+			margin-bottom: 26px;
+			line-height: 140%;
+			@media (max-width: 480px) {
+				@include H5-semibold;
+				margin-bottom: 20px;
+			}
+		}
+		.hero__subtitle {
+			@include H5-regular;
+			line-height: 1.4;
+			@media (max-width: 480px) {
+				@include H6-regular;
+			}
+		}
+		.hero__buttons {
+			margin-top: 26px;
+			display: flex;
+			gap: 10px;
+			@media (max-width: 480px) {
+				flex-direction: column;
+				margin-top: 20px;
+			}
+			.hero__buttons-commerceBtn {
+				@include H5-regular;
+				@include main-btn;
+				padding: 17px 15px;
+			}
+			.hero__buttons-consultBtn {
+				@include gray-btn;
+				@include H5-regular;
+				padding: 17px 15px;
+			}
+		}
+	}
+}

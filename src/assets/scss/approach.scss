@@ -1,0 +1,113 @@
+/* Стили для страницы approach */
+@use 'variables' as *;
+
+.approach {
+	padding: 110px 0;
+	@media (max-width: 480px) {
+		padding: 50px 0;
+	}
+	.container {
+		.approach__title {
+			@include H2-bold;
+			margin-bottom: 10px;
+			@media (max-width: 480px) {
+				@include H4-medium;
+			}
+			
+		}
+		.approach__subtitle {
+			@include H3-semibold;
+			padding-bottom: 14px;
+			border-bottom: 1px solid $green;
+			line-height: 1.4;
+			@media (max-width: 480px) {
+				@include H5-regular;
+			}
+			br {
+			}
+		}
+		.approach__list {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 20px;
+			margin-top: 50px;
+			@media (max-width: 1024px) {
+				grid-template-columns: 1fr;
+			}
+			@media (max-width: 768px) {
+				display: flex;
+				gap: 10px;
+				overflow-x: scroll;
+				&::-webkit-scrollbar:horizontal {
+					height: 0; /* убираем только горизонтальный скроллбар */
+				}
+				-ms-overflow-style: none; /* IE и старый Edge */
+				scrollbar-width: none; /* Firefox */
+			}
+			.approach__item {
+				padding: 20px;
+				background: $white;
+				border-radius: 8px;
+				display: flex;
+				gap: 18px;
+				align-items: start;
+				@media (max-width: 768px) {
+					flex-direction: column;
+					min-width: 320px;
+				}
+				.approach__item-content {
+					text-align: left;
+					position: relative;
+					display: flex;
+					flex-direction: column;
+					justify-content: space-between;
+					align-items: start;
+					height: 100%;
+					.approach__item-title {
+						@include H5-semibold;
+						text-align: left;
+						text-transform: uppercase;
+					}
+					.approach__item-text {
+						@include H6-regular;
+						text-align: left;
+						margin-top: 15px;
+					}
+					.approach__item-btn {
+						margin-top: 20px;
+						color: $green;
+						padding-bottom: 5px;
+						border-bottom: 1px dashed $green;
+						&:hover {
+						}
+						&:active {
+						}
+						&:focus {
+						}
+					}
+				}
+				.approach__item-image {
+					border-radius: 10px;
+					max-width: 240px;
+					width: 100%;
+					min-width: 240px;
+					@media (max-width: 768px) {
+						max-width: 280px;
+						object-fit: cover;
+					}
+				}
+			}
+		}
+		div {
+			text-align: center;
+			.approach-btn {
+				@include main-btn;
+				min-width: 280px;
+				margin-top: 50px;
+				@media (max-width: 480px) {
+					width: 100%;
+				}
+			}
+		}
+	}
+}

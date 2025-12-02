@@ -1,0 +1,100 @@
+/* Стили для страницы bonus */
+@use 'variables' as *;
+
+.bonus {
+	background: $white;
+	padding: 110px 0;
+	@media (max-width: 480px) {
+		padding: 50px 0;
+	}
+	.container {
+		display: flex;
+		justify-content: space-between;
+		gap: 44px;
+		@media (max-width: 768px) {
+			flex-direction: column;
+		}
+
+		.bonus__content {
+			.bonus__content-title {
+				@include H2-bold;
+				margin-bottom: 30px;
+				line-height: 1.4;
+				@media (max-width: 480px) {
+					@include H4-medium;
+				}
+			}
+			.bonus__content-subtitle {
+				font-family: 'Manrope', sans-serif;
+				font-size: 22px;
+				font-weight: 400;
+				line-height: 1.4;
+				@media (max-width: 480px) {
+					@include H5-regular;
+				}
+			}
+			.bonus__content-options {
+				display: flex;
+				flex-direction: column;
+				align-items: start;
+				margin-top: 35px;
+				gap: 10px;
+				@media (max-width: 480px) {
+					margin-top: 20px;
+				}
+				.bonus__content-option {
+					padding-bottom: 5px;
+					border-bottom: 1px dashed $green;
+					@include H5-regular;
+					display: inline-block;
+					line-height: 1.4;
+				}
+			}
+
+			.bonus__content-form {
+				display: flex;
+				flex-direction: column;
+				gap: 15px;
+				align-items: start;
+				margin-top: 30px;
+			}
+			.bonus__content-form-input {
+				background: $gray1;
+				padding: 14px 14px;
+				border-radius: 5px;
+				min-width: 420px;
+				@media (max-width: 480px) {
+					min-width: 0;
+					width: 100%;
+				}
+			}
+			.bonus__content-form-btn {
+				@include main-btn;
+				max-width: 270px;
+				width: 100%;
+				@media (max-width: 480px) {
+					max-width: none;
+				}
+				&:hover {
+				}
+				&:active {
+				}
+				&:focus {
+				}
+			}
+		}
+		.bonus__image {
+			border-radius: 8px;
+			@media (max-width: 480px) {
+				display: none;
+			}
+		}
+		.bonus__image-mobile {
+			display: none;
+			border-radius: 8px;
+			@media (max-width: 480px) {
+				display: block;
+			}
+		}
+	}
+}

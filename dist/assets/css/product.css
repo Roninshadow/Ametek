@@ -1,0 +1,98 @@
+@charset "UTF-8";
+/* Стили для страницы product */
+.product {
+    padding: 100px 0;
+}
+
+@media (max-width: 480px) {
+    .product {
+        padding: 50px 0;
+    }
+}
+
+.product .container .product__title {
+    color: #14141e;
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: uppercase;
+    line-height: 140%;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #339e61;
+}
+
+@media (max-width: 480px) {
+    .product .container .product__title {
+        color: #14141e;
+        font-weight: 700;
+        font-size: 18px;
+    }
+}
+
+.product .container .product__list {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 768px) {
+    .product .container .product__list {
+        display: -ms-flexbox;
+        display: flex;
+        gap: 10px;
+        overflow-x: scroll;
+    }
+
+    .product .container .product__list::-webkit-scrollbar:horizontal {
+        height: 0;
+ /* убираем только горизонтальный скроллбар */
+    }
+
+    .product .container .product__list {
+        -ms-overflow-style: none;
+ /* IE и старый Edge */
+        scrollbar-width: none;
+ /* Firefox */
+    }
+}
+
+.product .container .product__list .product__item {
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -ms-flex-align: start;
+    align-items: start;
+    height: 430px;
+}
+
+@media (max-width: 768px) {
+    .product .container .product__list .product__item {
+        min-width: 300px;
+    }
+}
+
+.product .container .product__list .product__item .product__item-image {
+    border-radius: 10px;
+}
+
+.product .container .product__list .product__item .product__item-title {
+    color: #14141e;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.product .container .product__list .product__item .product__item-btn {
+    margin-top: 18px;
+    color: #14141e;
+    font-weight: 400;
+    font-size: 16px;
+    color: #339e61;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #339e61;
+}

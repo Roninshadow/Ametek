@@ -1,0 +1,97 @@
+/* Стили для страницы about */
+@use 'variables' as *;
+
+.about {
+	padding: 100px 0;
+	@media (max-width: 480px) {
+		padding: 50px 0;
+	}
+	.container {
+		.about__title {
+			@include H2-bold;
+			padding-bottom: 14px;
+			border-bottom: 1px solid $green;
+			@media (max-width: 480px) {
+				@include H4-medium;
+			}
+		}
+		.about__flex {
+			display: flex;
+			background: $white;
+			margin-top: 50px;
+			align-items: start;
+			@media (max-width: 768px) {
+				flex-direction: column;
+			}
+			div {
+				padding: 20px;
+				.about__list {
+					max-height: 560px;
+					overflow: hidden;
+					@media (max-width: 768px) {
+						max-height: 865px;
+					}
+					.about__item {
+						margin-bottom: 12px;
+						.about__item-title {
+							@include H4-medium;
+							margin-bottom: 12px;
+							text-transform: uppercase;
+						}
+						.about__item-text {
+							@include H5-light;
+							@media (max-width: 480px) {
+								@include H6-light;
+							}
+						}
+					}
+				}
+				.about__list.active {
+					max-height: none;
+					overflow: hidden;
+				}
+				.about__list-btn {
+					@include H5-regular;
+					color: $gray3;
+					padding-bottom: 5px;
+					border-bottom: 1px dashed $gray3;
+					height: 25px;
+					@media (max-width: 375px) {
+						@include H6-regular;
+					color: $gray3;
+
+					}
+				}
+			}
+
+			.about__image {
+				max-width: 535px;
+				@media (max-width: 768px) {
+					max-width: 100%;
+				}
+			}
+		}
+		.about__subPluses {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			margin-top: 50px;
+			gap: 20px;
+			.about__subPlus {
+				background: $white;
+				border-radius: 6px;
+				text-align: center;
+				padding: 20px;
+			}
+			.about__subplus-title {
+				@include H0-bold;
+				color: $green;
+				line-height: 1.4;
+			}
+			.about__subPlus-name {
+				@include H6-regular;
+				margin-top: 8px;
+				line-height: 1.4;
+			}
+		}
+	}
+}
